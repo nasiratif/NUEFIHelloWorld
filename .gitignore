@@ -1,0 +1,7 @@
+# Visual Studio things
+.vs/
+# Build directory
+Build/
+
+# QEMU serial log
+serial.log

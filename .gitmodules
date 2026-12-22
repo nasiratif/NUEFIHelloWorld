@@ -1,0 +1,3 @@
+[submodule "NUEFI"]
+	path = NUEFI
+	url = https://github.com/nasiratif/NUEFI

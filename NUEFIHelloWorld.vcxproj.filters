@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="SDK">
+      <UniqueIdentifier>{6afeb704-b9d6-4e85-9cf8-8c705972f704}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK\Include">
+      <UniqueIdentifier>{5d5e7910-09cf-424d-b1c9-f9cad6509f76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK\Library">
+      <UniqueIdentifier>{bd588462-e8a1-4632-b678-8e4170061dab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK\Include\Uefi">
+      <UniqueIdentifier>{11be6b2e-5d25-4357-8fce-9bd2b682c6ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK\Include\Uefi\X64">
+      <UniqueIdentifier>{0039849f-b752-40a7-915d-0576e517627b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDK\Include\Uefi\Ia32">
+      <UniqueIdentifier>{5af43539-199d-46ca-b0ee-73cb6f0016d7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="NUEFI\Library\NuefiCommon.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiBootHelpers.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiDevicePath.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiPrint.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiStringUtils.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiProtocol.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiMemory.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiEfiTable.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\NuefiAcpi.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NUEFI\Library\Nuefix86.c">
+      <Filter>SDK\Library</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="NUEFI\Include\Uefi\Base.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\ConfidentialComputingGuestAttr.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\PiDxe.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\PiMm.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\PiPei.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\PiSmm.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\Uefi.h">
+      <Filter>SDK\Include\Uefi</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\Ia32\ProcessorBind.h">
+      <Filter>SDK\Include\Uefi\Ia32</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\Uefi\X64\ProcessorBind.h">
+      <Filter>SDK\Include\Uefi\X64</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiMemory.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiDevicePath.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiCommon.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiStringUtils.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiPrint.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiProtocol.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiBootHelpers.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiEfiTable.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="NUEFI\Include\NuefiAcpi.h">
+      <Filter>SDK\Include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="NUEFI\Library\NuefiMemoryx64.asm">
+      <Filter>SDK\Library</Filter>
+    </MASM>
+    <MASM Include="NUEFI\Library\NuefiMemoryx86.asm">
+      <Filter>SDK\Library</Filter>
+    </MASM>
+  </ItemGroup>
+</Project>

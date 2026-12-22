@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LocalDebuggerCommand>C:\Program Files\qemu\qemu-system-i386.exe</LocalDebuggerCommand>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommandArguments>-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-i386-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"$(OutDir)\"</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArgumentsHistory>-no-reboot -no-shutdown -d cpu_reset -serial file:serial.log -m 64M -drive if=pflash,format=raw,readonly=on,file=C:\Users\nasir\QEMU\share\edk2-x86_64-code.fd -drive if=pflash,format=raw,file=C:\Users\nasir\QEMU\share\edk2-i386-vars.fd -drive format=raw,file=fat:rw:C:\Users\nasir\QEMU\root\|-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"D:\Projects\NUEFIHelloWorld\Build\Ia32\Debug\\"|-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-i386-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"D:\Projects\NUEFIHelloWorld\Build\Ia32\Debug\\"|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerWorkingDirectory>C:\Program Files\qemu</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LocalDebuggerCommand>C:\Program Files\qemu\qemu-system-x86_64.exe</LocalDebuggerCommand>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommandArguments>-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"$(OutDir)\"</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArgumentsHistory>-no-reboot -no-shutdown -d cpu_reset -serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file=C:\Program Files\qemu\share\edk2-i386-vars.fd -drive format=raw,file=fat:rw:"C:\Program Files\qemu\root"|-no-reboot -no-shutdown -d cpu_reset -serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"C:\Program Files\qemu\root"|-no-reboot -no-shutdown -d cpu_reset -serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"D:\Projects\NUEFIHelloWorld\Build\X64\Debug\"|-no-reboot -no-shutdown -d cpu_reset -serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"D:\Projects\NUEFIHelloWorld\Build\X64\Debug\\"|-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"D:\Projects\NUEFIHelloWorld\Build\X64\Debug\\"|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerWorkingDirectory>C:\Program Files\qemu</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LocalDebuggerCommand>C:\Program Files\qemu\qemu-system-x86_64.exe</LocalDebuggerCommand>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommandArguments>-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-x86_64-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"$(OutDir)\"</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArgumentsHistory>-monitor vc:1024x768 -drive if=pflash,format=raw,readonly=on,file=C:\Users\nasir\QEMU\share\edk2-x86_64-code.fd -drive if=pflash,format=raw,file=C:\Users\nasir\QEMU\share\edk2-i386-vars.fd -drive format=raw,file=fat:rw:C:\Users\nasir\QEMU\root\|-drive if=pflash,format=raw,readonly=on,file=C:\Users\nasir\QEMU\share\edk2-x86_64-code.fd -drive if=pflash,format=raw,file=C:\Users\nasir\QEMU\share\edk2-i386-vars.fd -drive format=raw,file=fat:rw:C:\Users\nasir\QEMU\root\|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerWorkingDirectory>C:\Program Files\qemu</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LocalDebuggerCommandArguments>-serial file:serial.log -m 256M -drive if=pflash,format=raw,readonly=on,file="C:\Program Files\qemu\share\edk2-i386-code.fd" -drive if=pflash,format=raw,file="C:\Program Files\qemu\share\edk2-i386-vars.fd" -drive format=raw,file=fat:rw:"$(OutDir)\"</LocalDebuggerCommandArguments>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommand>C:\Program Files\qemu\qemu-system-i386.exe</LocalDebuggerCommand>
+    <LocalDebuggerWorkingDirectory>C:\Program Files\qemu</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+</Project>
