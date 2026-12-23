@@ -7,7 +7,7 @@ This is the template project for my [NUEFI](https://github.com/nasiratif/NUEFI) 
 This project uses submodules, so it is not recommended that you download this repository as a ZIP. Instead, you should clone the repository:
 
 ```bat
-git clone https://github.com/nasiratif/NUEFI
+git clone https://github.com/nasiratif/NUEFIHelloWorld
 ```
 
 Afterwards, init submodules:
